@@ -1,0 +1,82 @@
+.card {
+    margin-top: 25px;
+    margin-left: 90px;
+    margin-bottom: 10px;
+    border: 0.5px solid;
+    border-radius: 10px;
+    max-width: 800px;
+    min-height: 150px;
+
+    background-color: hsl(200, 3%, 18%);
+
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 20px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 15px 20px 20px 0;
+    flex: 1;
+    min-width: 0;
+}
+
+.author {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+}
+
+.author a {
+    text-decoration: none;
+    color: hsla(203, 57%, 63%, 0.998);
+}
+
+.author a:hover {
+    color: hsla(203, 51%, 54%, 0.888);
+    cursor: pointer;
+}
+
+.author a,
+.author time {
+    white-space: nowrap;
+}
+
+.divider {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 8px 0;
+}
+
+.title,
+.postContent {
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.title {
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 7px;
+    line-height: 1.3;
+}
+
+.postContent {
+    color: hsla(0, 0%, 100%, 0.708);
+}

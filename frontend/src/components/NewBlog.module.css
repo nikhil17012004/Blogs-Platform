@@ -1,0 +1,144 @@
+.page {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Overrides and additions to AuthPage form */
+.form {
+    width: 100%;
+    max-width: 800px;
+    margin-left: 0;
+    margin-right: 0;
+    min-height: 50vh;
+}
+
+/* Heading */
+.heading {
+    margin-top: 25px;
+    margin-bottom: 8px;
+    font-size: 25px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: hsl(214, 20%, 69%);
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* Textarea */
+.form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+
+    min-height: 220px;
+    padding: 10px;
+    margin-top: 10px;
+
+    border: 0.8px hsla(0, 1%, 46%, 0.895) solid;
+    border-radius: 5px;
+
+    background-color: hsla(216, 23%, 13%, 0.792);
+    color: white;
+
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.6;
+
+    resize: vertical;
+}
+
+.form textarea:focus {
+    border-color: hsla(210, 7%, 73%, 0.89);
+    outline: none;
+    box-shadow: 0 0 0 2px hsla(207, 73%, 57%, 0.25);
+}
+
+.form textarea::placeholder {
+    color: hsl(214, 10%, 55%);
+}
+
+.form textarea:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Validation */
+.invalid {
+    border-color: #fc8181 !important;
+}
+
+.fieldFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.charCount {
+    font-size: 12px;
+    color: hsl(214, 20%, 69%);
+    margin-top: 6px;
+    white-space: nowrap;
+}
+
+/* Buttons */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.cancelButton {
+    height: 40px;
+    min-width: 95px;
+    padding: 0 12px;
+
+    margin-top: 20px;
+    border-radius: 7px;
+    border: 1px solid hsla(0, 0%, 100%, 0.331);
+
+    font-size: 16px;
+    color: white;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.cancelButton:hover {
+    background-color: hsla(228, 6%, 51%, 0.5);
+}
+
+.cancelButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .page {
+        padding: 0 12px;
+    }
+
+    .form {
+        padding: 20px;
+        padding-top: 2px;
+    }
+
+    .heading {
+        font-size: 22px;
+    }
+
+    .actions {
+        flex-direction: column-reverse;
+        gap: 0;
+    }
+
+    .actions button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,85 @@
+.navbar{
+    background-color: hsla(196, 63%, 56%, 0.788);
+    color: hsla(0, 21%, 95%, 0.986);
+    height: 56px;
+    position: sticky;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+    z-index: 100;
+}
+
+.container{
+    height: 100%;
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 30px;
+    padding: 0 1rem;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left, .right{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.right{
+    gap: 0.75rem;
+    margin-right: 2rem;
+}
+
+.brand {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: hsla(0, 0%, 100%, 0.829);
+    text-decoration: none;
+}
+
+.link{
+    color: hsla(0, 0%, 100%, 0.75);
+    text-decoration: none;
+    font-weight: 500;
+
+    border: 1px solid hsl(0, 10%, 96%);
+    padding: 0.28rem 0.67rem;
+    border-radius: 6px;
+}
+
+.link:hover {
+    color: hsla(186, 53%, 42%, 0.705);
+    background-color: white;
+}
+
+.logout {
+    background: none;
+    font-size: 17px;
+    border: 0.5px white solid;
+    cursor: pointer;
+    padding: 0.28rem 0.67rem;
+    border-radius: 6px;
+}
+
+.newPost {
+    color: hsla(186, 53%, 42%, 0.705);
+    background-color: white;
+}
+.newPost:hover {
+    background-color: hsla(0, 0%, 100%, 0.824);
+}
+
+.username {
+    color: hsla(0, 0%, 100%, 0.75);
+    text-decoration: none;
+    font-weight: 500;
+
+    border: 1px solid hsl(0, 10%, 96%);
+    padding: 0.28rem 0.67rem;
+    border-radius: 6px;
+}
+
+.username:hover {
+    color: hsla(186, 53%, 42%, 0.705);
+    background-color: white;
+}
